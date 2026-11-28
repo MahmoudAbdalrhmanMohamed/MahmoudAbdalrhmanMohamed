@@ -1,16 +1,19 @@
-## Hi there 👋
+# Mahmoud Abdelrahman
 
-<!--
-**MahmoudAbdalrhmanMohamed/MahmoudAbdalrhmanMohamed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack developer. Vue and Nuxt on the front, NestJS and Node behind it. Based in Egypt, open to Full-Stack roles and freelance work.
 
-Here are some ideas to get you started:
+## Featured
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Resux](https://github.com/MahmoudAbdalrhmanMohamed/resux)**: a web framework that resumes in the browser instead of re-running the app. I built the compiler, the runtime, file-based routing and the CLI. v1.1.0 on [npm](https://www.npmjs.com/package/resuxjs). [Docs](https://mahmoudabdalrhmanmohamed.github.io/resux-docs/)
+- **[TaskFlow API](https://github.com/MahmoudAbdalrhmanMohamed/taskflow-nestjs-api)**: NestJS, Prisma, PostgreSQL, JWT auth, Swagger, Docker.
+- **[Task manager](https://github.com/MahmoudAbdalrhmanMohamed/task-manger)**: Node.js, Express, MongoDB.
+
+## Stack
+
+Vue, Nuxt, TypeScript, Tailwind, NestJS, Node.js, PostgreSQL, MongoDB, Docker.
+
+## Links
+
+- Portfolio: https://mahmoudabdalrhmanmohamed.github.io/Portfolio/
+- LinkedIn: https://www.linkedin.com/in/mahmoud-full-stack
+- Email: mahnoudhouda5632523@gmail.com
