@@ -22,6 +22,10 @@ I build web apps end to end, and I maintain a web framework of my own. Based in 
 </p>
 
 <p align="center">
+  <a href="https://resux-docs.vercel.app/"><img alt="Built with Resux" src="https://img.shields.io/badge/built%20with-Resux-3f3f46?style=flat-square&labelColor=18181b"></a>
+</p>
+
+<p align="center">
   <img height="150" alt="GitHub contributions" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MahmoudAbdalrhmanMohamed&theme=github_dark">
   <img height="150" alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MahmoudAbdalrhmanMohamed&theme=github_dark">
 </p>
@@ -43,5 +47,6 @@ Much of that work is bilingual Arabic and English, right to left included.
   <a href="https://mahmoud-abdelrahman.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/mahmoud-full-stack">LinkedIn</a> ·
   <a href="https://resux-docs.vercel.app/">Docs</a> ·
+  <a href="https://resux-js-proof.vercel.app/measure">Measure page</a> ·
   <a href="mailto:mahnoudhouda5632523@gmail.com">Email</a>
 </p>
